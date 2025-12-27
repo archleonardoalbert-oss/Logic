@@ -47,10 +47,3 @@ class Proposition():
     def __str__(self):
         return f"{self.value}"
 
-A = Proposition(True)
-B = Proposition(False)
-D = Proposition(True)
-C = A.ssi(B + D.ssi(A)) >> D
-sC = 'A.ssi(B + D.ssi(A)) >> D'
-
-print(C)

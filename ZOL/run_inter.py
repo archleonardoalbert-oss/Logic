@@ -3,6 +3,7 @@ namespace = {'Proposition' : Proposition}
 
 
 
+
 def Run(proposition : str) -> list[str]:
     list_prop = []
     for p in proposition:
