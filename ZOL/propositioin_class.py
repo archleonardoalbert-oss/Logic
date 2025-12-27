@@ -3,6 +3,7 @@
 # + -> or
 # * -> and
 # - -> not
+# >> -> implica
 class Proposition():
     def __init__(self, value : bool):
         self.value = value
@@ -49,6 +50,7 @@ class Proposition():
 A = Proposition(True)
 B = Proposition(False)
 D = Proposition(True)
-C = A.ssi(B + D.ssi(A))
+C = A.ssi(B + D.ssi(A)) >> D
+sC = 'A.ssi(B + D.ssi(A)) >> D'
 
 print(C)
